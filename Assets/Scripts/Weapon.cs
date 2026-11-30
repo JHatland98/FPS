@@ -28,6 +28,9 @@ public class Weapon : MonoBehaviour
 
     [SerializeField] float  hitEffectLifetime = 0.1f;
 
+    //Sound file thingy
+    public AudioSource shootSound;
+
     // Runs once when the object loads.
     void Awake()
     {
@@ -83,10 +86,11 @@ public class Weapon : MonoBehaviour
         // TODO:
         // Muzzle flash effect
         PlayMuzzleFlash();
-       
+
 
         // Integrate ammo system
         // Play a "shoot" sound?
+        shootSound.Play();
     }
 
     // Fires the raycast and reports what it hits.

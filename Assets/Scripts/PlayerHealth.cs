@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class PlayerHealth : MonoBehaviour
 {
@@ -10,10 +11,16 @@ public class PlayerHealth : MonoBehaviour
     {
         hitPoints -= damage;
 
-        if(hitPoints <= damage)
+
+        if (hitPoints <= 0)
         {
-            print("Player died!");
+            Die();
         }
     }
-    // Students add Die() in Week 16.
+
+    void Die()
+    {
+        print("Player died!");
+        SceneManager.LoadScene("GameOver");
+    }
 }

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: c302b28fe83d97c48b010f59aa3eaec0
+timeCreated: 1501428958
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 104282
+  packageName: Single Skeleton Warrior
+  packageVersion: 1.0
+  assetPath: Assets/SkeletonDemo/Models/Materials/SkeletonBody_Material.mat
+  uploadId: 211537
