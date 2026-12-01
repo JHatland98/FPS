@@ -8,7 +8,7 @@ AnimatorState:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: AttackPlaceHolder
-  m_Speed: 0.36
+  m_Speed: 1
   m_CycleOffset: 0
   m_Transitions:
   - {fileID: -7275886547981060983}
@@ -22,7 +22,7 @@ AnimatorState:
   m_MirrorParameterActive: 0
   m_CycleOffsetParameterActive: 0
   m_TimeParameterActive: 0
-  m_Motion: {fileID: 7400000, guid: c8dd9da273cd84d41bd2be74fab26190, type: 3}
+  m_Motion: {fileID: 7400000, guid: 0df1cfb266b63574c81c3293bf559ebd, type: 2}
   m_Tag: 
   m_SpeedParameter: 
   m_MirrorParameter: 
@@ -313,7 +313,7 @@ AnimatorState:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: RunPlaceHolder
-  m_Speed: 0.4
+  m_Speed: 1
   m_CycleOffset: 0
   m_Transitions:
   - {fileID: -2848627472241463449}

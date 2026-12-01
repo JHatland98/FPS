@@ -4,7 +4,9 @@ using UnityEngine.SceneManagement;
 public class PlayerHealth : MonoBehaviour
 {
      // How much damage the player can take before it dies.
-    [SerializeField] float hitPoints = 100f;
+    public float hitPoints = 100f;
+
+    [SerializeField] float maxHitPoints = 100f;
 
 
     public void TakeDamage(float damage)
@@ -18,6 +20,16 @@ public class PlayerHealth : MonoBehaviour
         }
     }
 
+       public void Heal(float healingAmount)
+    {
+        hitPoints += healingAmount;
+
+        if (hitPoints > maxHitPoints)
+        {
+            hitPoints = maxHitPoints;
+        }
+    }
+    
     void Die()
     {
         print("Player died!");
