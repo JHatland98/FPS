@@ -16,6 +16,10 @@ public class GameOverScript : MonoBehaviour
 
     private void Start()
     {
+        Cursor.lockState = CursorLockMode.None;
+
+        // Makes the cursor visible again
+        Cursor.visible = true;
         // Ensure the UI is hidden when the game starts
         if (uiElement != null)
         {

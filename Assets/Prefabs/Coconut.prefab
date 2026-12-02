@@ -28,7 +28,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 0.5931145, y: 0.5931145, z: 0.5931145}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 30792990349209737}
@@ -53,7 +53,7 @@ CapsuleCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 2
-  m_Radius: 1
+  m_Radius: 0.64
   m_Height: 1
   m_Direction: 1
   m_Center: {x: 0, y: 0, z: 0}
@@ -70,6 +70,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HealingObject
   healingAmount: 25
+  maxHitPoints: 100
+  healingSound: {fileID: 8300000, guid: d98512e396afab944aae50bf50c6dbc1, type: 3}
+  notHealedSound: {fileID: 8300000, guid: e4486102034752f419ebb5ddd95ebaaf, type: 3}
 --- !u!1001 &569669561791240034
 PrefabInstance:
   m_ObjectHideFlags: 0

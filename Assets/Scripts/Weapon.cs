@@ -31,13 +31,16 @@ public class Weapon : MonoBehaviour
 
     [SerializeField] TextMeshProUGUI ammoText;
 
-    //Sound file thingy
-    public AudioSource shootSound;
+   public AudioSource shootAudio;
+    public AudioSource noAudio;
 
-    public AudioSource noAmmoSound;
-    // Runs once when the object loads.
+
+   
     void Awake()
     {
+        AudioSource[] audios = GetComponents<AudioSource>();
+        shootAudio = audios[0];
+        noAudio = audios[1];
         // The ~ flips the Weapons mask so it means "every layer except Weapons".
         shootMask = ~LayerMask.GetMask("Weapons");
 
@@ -88,7 +91,7 @@ public class Weapon : MonoBehaviour
     // Everything that happens when the gun fires.
     void Shoot()
     {
-        if(ammo.GetCurrentAmmo(ammoType) > 0);
+        if(ammo.GetCurrentAmmo(ammoType) > 0)
         {
              ProcessRaycast();
 
@@ -98,14 +101,14 @@ public class Weapon : MonoBehaviour
 
         ammo.ReduceCurrentAmmo(ammoType);
 
-         // Integrate ammo system
-        // Play a "shoot" sound?
-        shootSound.Play();
+            // Integrate ammo system
+            // Play a "shoot" sound?
+            shootAudio.Play();
         }
-        // else
-        // {
-        //     noAmmoSound.Play();
-        // }
+        else
+       {
+           noAudio.Play();
+        }
        
 
 
