@@ -34,6 +34,7 @@ public class TreasurePickUp : MonoBehaviour
             // Load next scene after 3 pickups
             if (objectsCollected >= 3)
             {
+                objectsCollected = 0;
                 SceneManager.LoadScene(3);
             }
         }
