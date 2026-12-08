@@ -9,6 +9,12 @@ public class DisplayDamage : MonoBehaviour
 
     void Start()
     {
+         // Hides the mouse cursor
+        Cursor.visible = false;
+
+        // Optional: Locks the cursor to the center of the screen (best for 3D/FPS camera look)
+        Cursor.lockState = CursorLockMode.Locked;
+
         impactCanvas.enabled = false;
     }
 
